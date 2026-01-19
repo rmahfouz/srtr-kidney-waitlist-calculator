@@ -1,0 +1,36 @@
+# SRTR Data (do not commit PHI)
+*.sas7bdat
+data/raw/
+data/processed/*.parquet
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+.env
+
+# Models (large files)
+models/*.pkl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Archives
+Phase1_Archive/
+TiTER_Archive_v2/
